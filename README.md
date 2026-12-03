@@ -1,16 +1,57 @@
-# React + Vite
+# Weather App – COMP 3123 Lab Test 2
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+**Student ID:** 101570367
+**Live demo:** [your Vercel URL]
 
-Currently, two official plugins are available:
+## Description
+A React weather app that shows the current weather for any city. The background theme changes with the weather and time of day.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## API Used
+[OpenWeatherMap](https://openweathermap.org/current) – Current Weather endpoint.
 
-## React Compiler
+## Tech
+- React + Vite
+- RxJS (Subject, filter, switchMap, catchError) for search
+- useState, useEffect, props
+- Poppins font (Google Fonts), OpenWeatherMap icons
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Setup
+```bash
+git clone https://github.com/hooman-abedi/101570367_comp3123_labtest2.git
+cd 101570367_comp3123_labtest2
+npm install
+```
+Create a `.env` file in the project root:
+```
+VITE_OWM_KEY=your_api_key
+```
+Then run:
+```bash
+npm run dev
+```
 
-## Expanding the Oxlint configuration
+## Screenshots
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+### Home (Toronto on load)
+![Home](screenshots/home.png)
+[one sentence on what it shows]
+
+### Search another city
+![Search](screenshots/search.png)
+[one sentence]
+
+### Night theme
+![Night](screenshots/night.png)
+[one sentence]
+
+### Error handling
+![Error](screenshots/error.png)
+[one sentence]
+
+### Postman response
+![Postman](screenshots/postman.png)
+
+## Notes
+- Temperatures are in °C (`units=metric`).
+- Sunrise and sunset are shown in the searched city's local time.
+- The API key is kept in `.env` and is not committed to GitHub.
