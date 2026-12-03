@@ -55,3 +55,5 @@ npm run dev
 - Temperatures are in °C (`units=metric`).
 - Sunrise and sunset are shown in the searched city's local time.
 - The API key is kept in `.env` and is not committed to GitHub.
+
+**Live demo:** https://101570367-comp3123-labtest2.vercel.app
