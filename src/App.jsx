@@ -2,7 +2,7 @@ import { useState, useEffect, useMemo } from "react";
 import { Subject, debounceTime, switchMap, filter } from "rxjs";
 import { getWeather } from "./api";
 import "./App.css";
-
+import WeatherCard from "./components/WeatherCard";
 function App() {
   const [city, setCity] = useState("Toronto");
   const [data, setData] = useState(null);
@@ -24,7 +24,8 @@ function App() {
   return (
     <div className="app">
       <input value={city} onChange={handleChange} placeholder="Search city..." />
-      {/* Step 9 goes here */}
+      {data?.cod === 200 && <WeatherCard data={data} />}
+      {data?.cod === "404" && <p>City not found</p>}
     </div>
   );
 }
